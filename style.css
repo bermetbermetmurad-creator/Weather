@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.container{
+    max-width: 1600px;
+    margin: auto;
+}
+.header{
+    background-color: teal;
+    padding: 40px;
+}
+h1{
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+}
+.search-box{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+input{
+    width: 460px;
+    padding: 15px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 20px;
+}
+button{
+    width: 120px;
+    border: none;
+    border-radius: 30px;
+    background-color: #e8e866;
+    font-size: 25px;
+    font-weight: 600;
+    color: white;
+}
+.weather-app{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+.weather-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 380px;
+    height: 330px;
+    box-shadow: 0px 4px 6px #181318;
+    border-radius: 15px;
+    padding: 20px;
+}
+h2{
+    display: flex;
+    align-items: center;
+    font-size: 28px;
+}
+img{
+    width: 50px;
+    height: 50px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+}.temperatura{
+    font-size: 30px;
+    padding: 10px;
+    line-height: 75px;
+    font-weight: 900;
+}
+.description, .speed{
+    font-size: 25px;
+    line-height: 50px;
+    color: #555;
+    font-weight: 900;
+}
